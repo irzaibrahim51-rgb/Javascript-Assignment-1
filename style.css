@@ -1,0 +1,72 @@
+body {
+    background: linear-gradient(135deg, #FF6B6B, #4ECDC4, #556270);
+    background-size: 400% 400%;
+    animation: gradientBG 15s ease infinite;
+    font-family: 'Outfit', sans-serif;
+    color: #333;
+}
+
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.glass-effect {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    width: 350px;
+    max-width: 90vw;
+}
+
+.display {
+    background: rgba(0, 0, 0, 0.75);
+    min-height: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    word-wrap: break-word;
+    word-break: break-all;
+}
+
+.btn {
+    border: none;
+    transition: all 0.2s ease;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 8px rgba(0,0,0,0.15);
+    filter: brightness(1.1);
+}
+
+.btn:active {
+    transform: translateY(0);
+}
+
+.btn-light {
+    background-color: rgba(255, 255, 255, 0.9);
+    color: #333;
+}
+
+.btn-primary {
+    background-color: #4D96FF;
+    color: white;
+}
+
+.btn-danger {
+    background-color: #FF6B6B;
+    color: white;
+}
+
+.btn-warning {
+    background-color: #FFD93D;
+    color: black;
+}
+
+.btn-success {
+    background-color: #6BCB77;
+    color: white;
+}
